@@ -14,12 +14,19 @@
 const ND_TANDA_1 = 'https://nhandan.vn/nhung-sac-mau-am-nhac-duoi-tan-da-post989669.html'
 const ND_TANDA_2 = 'https://nhandan.vn/anh-tan-da-so-thu-2-hen-nhau-giua-thu-do-thang-muoi-post994393.html'
 const ND_TANDA_3 = 'https://nhandan.vn/anh-vinh-khuat-cung-nghich-va-sloth-chay-het-minh-tai-tan-da-show-post997855.html'
+const ND_TANDA_5 = 'https://nhandan.vn/anh-hoang-thuy-linh-cung-cac-ca-si-tre-khuay-dong-tan-da-show-so-5-post1004558.html'
 const ND_TANDA_6 = 'https://nhandan.vn/anh-tan-da-show-so-6-tiep-lua-tu-hao-qua-nhung-giai-dieu-viet-post1007881.html'
 
 const yt = (id) => `https://www.youtube.com/watch?v=${id}`
 
 /* Bài báo về Tán Đa có nhắc tới nghệ sĩ (dùng chung giữa các hồ sơ) */
 const P = {
+  ndSo5Dien: { outlet: 'Báo Nhân Dân', title: '“Tán Đa show” số 5: Âm nhạc đương đại lan tỏa giá trị văn hóa Việt', date: '2026-11-21', url: 'https://nhandan.vn/tan-da-show-so-5-am-nhac-duong-dai-lan-toa-gia-tri-van-hoa-viet-post1004523.html' },
+  ndSo5Anh: { outlet: 'Báo Nhân Dân', title: 'Hoàng Thùy Linh cùng các ca sĩ trẻ khuấy động “Tán Đa show” số 5', date: '2026-11-22', url: ND_TANDA_5 },
+  ndSo5Video: { outlet: 'Báo Nhân Dân', title: 'Bùng nổ cảm xúc, lan tỏa tình yêu văn hóa Việt tại Tán Đa Show 5', date: '2026-11-22', url: 'https://nhandan.vn/video-bung-no-cam-xuc-lan-toa-tinh-yeu-van-hoa-viet-tai-tan-da-show-5-post1004598.html' },
+  hnmSo5: { outlet: 'Báo Hà Nội mới', title: '“Tán Đa Show” #5: Kết nối những sắc màu văn hóa bằng âm nhạc', date: '2026-11-21', url: 'https://hanoimoi.vn/tan-da-show-5-ket-noi-nhung-sac-mau-van-hoa-bang-am-nhac-1767100.html' },
+  xayDungSo5: { outlet: 'Báo Xây dựng', title: 'Từ những bản rock mang âm hưởng dân gian đến câu chuyện văn hóa Việt trong Tán Đa show', date: '2026-11-22', url: 'https://baoxaydung.vn/tu-nhung-ban-rock-mang-am-huong-dan-gian-den-cau-chuyen-van-hoa-viet-trong-tan-da-show-192261122111854214.htm' },
+  congLySo5: { outlet: 'Báo Công lý', title: 'Tán Đa Show 5: Hoàng Thùy Linh hát hit ‘See tình’', date: '2026-11-22', url: 'https://congly.vn/tan-da-show-5-hoang-thuy-linh-hat-hit-see-tinh-548703.html' },
   ndSo6: { outlet: 'Báo Nhân Dân', title: '“Tán Đa Show” số 6: Tiếp lửa tự hào qua những giai điệu Việt', date: '2026-12-06', url: ND_TANDA_6 },
   ndSo6Video: { outlet: 'Báo Nhân Dân', title: 'Một đêm nhạc dưới tán đa, cách người trẻ nói lời tự hào dân tộc', date: '2026-12-06', url: 'https://nhandan.vn/video-mot-dem-nhac-duoi-tan-da-cach-nguoi-tre-noi-loi-tu-hao-dan-toc-post1007929.html' },
   ndGuongMat6: { outlet: 'Báo Nhân Dân', title: 'Những gương mặt tham gia Tán Đa Show số 6', date: '2026-12-04', url: 'https://nhandan.vn/nhung-guong-mat-tham-gia-tan-da-show-so-6-post1007424.html' },
@@ -305,12 +312,21 @@ export const PROFILES = {
       { type: 'spotify', url: 'https://open.spotify.com/artist/0r63ReVRjxrS4ATbLrdcrL' },
     ],
     songs: [
-      { title: 'See tình', url: yt('gJHSDZfJrRY'), note: 'Official Music Video · album “LINK”' },
-      { title: 'Để Mị nói cho mà nghe', url: yt('JAhdeizXpaQ'), note: 'Official Music Video · album “Hoàng”' },
-      { title: 'Bo xì bo', url: yt('LxNzRN8EMcw'), note: 'Official Music Video' },
+      { title: 'See tình', url: yt('gJHSDZfJrRY'), note: 'Official Music Video · album “LINK”', live: true },
+      { title: 'Để Mị nói cho mà nghe', url: yt('JAhdeizXpaQ'), note: 'Official Music Video · album “Hoàng” · hát mashup tại Tán Đa', live: true },
+      { title: 'Bo xì bo', url: yt('LxNzRN8EMcw'), note: 'Official Music Video · hát mashup tại Tán Đa', live: true },
       { title: 'Vô Lượng Kiếp', url: yt('JlmKqFJIp8k'), note: 'Music Gallery Video · 2026' },
     ],
+    photos: [
+      ndPhoto('artists/hoang-thuy-linh-1.webp', 1280, 829, 'Hoàng Thùy Linh gây ấn tượng với “See tình”, cùng bản mashup “Để Mị nói cho mà nghe” và “Bo xì bo”.', ND_TANDA_5),
+      ndPhoto('artists/hoang-thuy-linh-2.webp', 1280, 854, 'Hoàng Thùy Linh — gương mặt nổi bật với hành trình theo đuổi âm nhạc đương đại mang đậm bản sắc dân tộc.', ND_TANDA_5),
+      ndPhoto('artists/hoang-thuy-linh-3.webp', 1280, 721, 'Hoàng Thùy Linh cùng khán giả của Tán Đa show.', ND_TANDA_5),
+    ],
     press: [
+      P.ndSo5Dien,
+      P.ndSo5Anh,
+      { outlet: 'VnExpress', title: 'Hoàng Thùy Linh hát hit ‘See tình’ ở phố đi bộ Hồ Gươm', date: '2026-11-22', url: 'https://vnexpress.net/hoang-thuy-linh-hat-hit-see-tinh-o-pho-di-bo-ho-guom-5147533.html' },
+      P.congLySo5,
       P.ndSo5,
       { outlet: 'Báo Sài Gòn Giải Phóng', title: 'Hoàng Thùy Linh “thắng lớn” 5 hạng mục Làn Sóng Xanh 2022, Mỹ Tâm nhận giải Biểu tượng của năm', date: '2023-01-06', url: 'https://www.sggp.org.vn/hoang-thuy-linh-thang-lon-5-hang-muc-lan-song-xanh-2022-my-tam-nhan-giai-bieu-tuong-cua-nam-post674688.html' },
     ],
@@ -320,10 +336,14 @@ export const PROFILES = {
 
   'mun-go': {
     intro:
-      'Ban nhạc rock trẻ của Hà Nội — kênh chính thức tự giới thiệu “tập chơi rock” — ra mắt từ cuối năm 2021. Âm nhạc của Mủn Gỗ khai thác chất liệu văn hóa, âm hưởng dân gian và vẻ đẹp các vùng miền Việt Nam theo cách mới mẻ; trên sân khấu, nhóm đưa sáo, đàn tranh và dàn bè biểu diễn trực tiếp. Những bài được đón nhận có “Mị Châu”, “Ông Hoàng Bảy”, “Ô Quy Hồ” và OST phim “Cách em 1 milimet”.',
+      'Ban nhạc rock trẻ của Hà Nội — kênh chính thức tự giới thiệu “tập chơi rock” — thành lập cuối năm 2021, hiện có sáu thành viên chính thức (có thể lên 11–12 người khi thêm nghệ sĩ nhạc cụ dân tộc và đội bè). Trưởng nhóm Nguyễn Nam Giang vốn là kỹ sư cầu đường; những chuyến công tác trên các tuyến quốc lộ miền núi phía Bắc cho anh nhiều câu chuyện của người dân bản địa để viết nhạc. Âm nhạc của Mủn Gỗ khai thác chất liệu văn hóa, âm hưởng dân gian và vẻ đẹp các vùng miền Việt Nam theo cách mới mẻ; trên sân khấu, nhóm đưa sáo, đàn tranh và dàn bè biểu diễn trực tiếp. Những bài được đón nhận có “Mị Châu”, “Ông Hoàng Bảy”, “Ô Quy Hồ” và OST phim “Cách em 1 milimet”.',
     facts: [
       { label: 'Sản phẩm', value: 'Album “Chuyện chàng Mủn Gỗ” (2022) · “Yêu và Đi” (2023) · “Cùng Em” (2026)' },
       { label: 'Sân khấu', value: 'Liveshow “Yêu và Đi” · Lễ hội âm nhạc quốc tế Hò Dô 2024 (TP.HCM) · minishow “Cùng Em” (01/2026)' },
+    ],
+    members: [
+      { name: 'Quách Huy Hải', role: 'Giọng ca chính' },
+      { name: 'Nguyễn Nam Giang', role: 'Trưởng nhóm, sáng lập · Bass · Sáng tác chính' },
     ],
     links: [
       { type: 'facebook', url: 'https://www.facebook.com/bannhac.mungo' },
@@ -333,38 +353,52 @@ export const PROFILES = {
       { type: 'soundcloud', url: 'https://soundcloud.com/g-m-n-286260719' },
     ],
     songs: [
-      { title: 'Ông Hoàng Bảy', url: yt('puHT4_eBRyU'), note: 'MV Lyrics · album “Yêu và Đi”' },
-      { title: 'Lời nguyền Quan họ', url: yt('qz6ZBI-kDHg'), note: 'MV Lyrics' },
-      { title: 'Thênh thênh đại ngàn', url: 'https://www.youtube.com/watch?v=KC7bGDvYsD8&t=568s', note: 'Live · Liveshow “Yêu và Đi”' },
-      { title: 'Ô Quy Hồ', url: yt('njVwnUdOCFg'), note: 'MV Lyrics · album “Chuyện chàng Mủn Gỗ”' },
-      { title: 'Anh có về cùng em', url: yt('vHv8rnPmGOQ'), note: 'MV Lyrics · album “Yêu và Đi”' },
-      { title: 'Hoa trắng Sơn', url: '' },
+      { title: 'Ông Hoàng Bảy', url: yt('puHT4_eBRyU'), note: 'MV Lyrics · album “Yêu và Đi”', live: true },
+      { title: 'Lời nguyền Quan họ', url: yt('qz6ZBI-kDHg'), note: 'MV Lyrics', live: true },
+      { title: 'Thênh thênh đại ngàn', url: 'https://www.youtube.com/watch?v=KC7bGDvYsD8&t=568s', note: 'Live · Liveshow “Yêu và Đi”', live: true },
+      { title: 'Ô Quy Hồ', url: yt('njVwnUdOCFg'), note: 'MV Lyrics · album “Chuyện chàng Mủn Gỗ”', live: true },
+      { title: 'Anh có về cùng em', url: yt('vHv8rnPmGOQ'), note: 'MV Lyrics · album “Yêu và Đi”', live: true },
+      { title: 'Hoa trắng Sơn La', url: '', live: true },
       { title: 'Mị Châu', url: yt('qUkVyKWTamE'), note: 'Audio' },
       { title: 'Cách em 1 milimet', url: yt('662hq9mxKlA'), note: 'OST phim “Cách em 1 milimet” · Official MV' },
     ],
+    photos: [
+      ndPhoto('artists/mun-go-1.webp', 1280, 836, 'Quách Huy Hải — giọng ca chính của ban nhạc Mủn Gỗ.', ND_TANDA_5),
+      ndPhoto('artists/magma-mun-go-1.webp', 1280, 795, 'Màn phối hợp giữa The Magma và Mủn Gỗ.', ND_TANDA_5),
+    ],
     press: [
+      { outlet: 'Báo Dân Việt', title: 'Mủn Gỗ kể câu chuyện văn hóa dưới tán đa hơn 300 tuổi', date: '2026-11-24', url: 'https://danviet.vn/mun-go-ke-cau-chuyen-van-hoa-duoi-tan-da-hon-300-tuoi-d1477462.html' },
+      P.xayDungSo5,
+      P.ndSo5Dien,
+      P.hnmSo5,
       P.ndSo5,
       { outlet: 'Báo Tuổi Trẻ', title: 'Rap giảm nhiệt, rock ấm lên', date: '2024-12-04', url: 'https://tuoitre.vn/rap-giam-nhiet-rock-am-len-20241204093350571.htm' },
     ],
     // NGUỒN: kênh YouTube chính thức @bannhac.mungo21 (mô tả "tập chơi rock", tham gia YouTube 16/12/2021, link MXH, mô tả MV + danh sách bài Full Liveshow "Yêu và Đi") ·
     //         Apple Music (album + năm) · Tuổi Trẻ 04/12/2024 (rocker trẻ, sáo/đàn tranh/dàn bè, Hò Dô, Mị Châu/Ông Hoàng Bảy) · Báo Nhân Dân 17/11/2026 (chất liệu văn hóa, âm hưởng dân gian).
-    // Chưa tìm được nguồn ghi tên/vai trò thành viên → không có mục Thành viên. "Hoa trắng Sơn" chưa có bản chính thức trên kênh nên không gắn link.
+    //         Thành viên + lai lịch Nam Giang: Báo Nhân Dân 21/11/2026, Công Lý 22/11/2026, Xây dựng 22/11/2026 (Nam Giang chơi bass, sáng tác chính, đồng thời là trưởng nhóm The Magma).
+    //         Mới có nguồn ghi tên 2/6 thành viên → mục Thành viên chỉ liệt kê 2 người này. Tên bài "Hoa trắng Sơn La" theo Hà Nội mới + VietnamNet; chưa có bản chính thức trên kênh nên không gắn link.
   },
 
   'lucy-tra-my-nhat-anh': {
     intro:
-      'Hai gương mặt nhí mở màn Tán Đa #05 – Ngày Văn hóa Việt Nam. Lucy Trà My (Đỗ Trà My) học tại Học viện Âm nhạc Quốc gia Việt Nam, là MC – ca sĩ nhí, Đại biểu Quốc hội Trẻ em, Cháu ngoan Bác Hồ cấp Trung ương 2025; cô từng mở màn Tán Đa #04 với tiết mục độc tấu đàn bầu. Nhật Anh là Cháu ngoan Bác Hồ cấp quận giai đoạn 2020–2025.',
+      'Hai gương mặt nhí mở màn Tán Đa #05 – Ngày Văn hóa Việt Nam, ngay sau màn flashmob. Lucy Trà My (Đỗ Trà My) học tại Học viện Âm nhạc Quốc gia Việt Nam, là MC – ca sĩ nhí, Đại biểu Quốc hội Trẻ em, Cháu ngoan Bác Hồ cấp Trung ương 2025; cô từng mở màn Tán Đa #04 với tiết mục độc tấu đàn bầu, và ở đêm này giao lưu với khán giả hoàn toàn bằng tiếng Anh. Đỗ Nhật Anh là học sinh lớp 8 Trường THCS Tây Hồ, học chuyên ngành violin tại Học viện Âm nhạc Quốc gia Việt Nam, Cháu ngoan Bác Hồ cấp quận giai đoạn 2020–2025 — lần đầu biểu diễn tại Tán Đa.',
     members: [
       { name: 'Lucy Trà My (Đỗ Trà My)', role: 'Ca sĩ · MC nhí' },
-      { name: 'Nhật Anh', role: 'Ca sĩ nhí' },
+      { name: 'Đỗ Nhật Anh', role: 'Ca sĩ nhí · học violin' },
     ],
     links: [{ type: 'youtube', url: 'https://www.youtube.com/@LucyTraMyOffical' }],
     songs: [
-      { title: 'Việt Nam những chuyến đi', url: '' },
-      { title: 'Tựa như cơn gió', url: '' },
+      { title: 'Việt Nam những chuyến đi', url: '', live: true },
+      { title: 'Tựa như cơn gió', url: '', live: true },
     ],
-    press: [P.ndSo5],
-    // NGUỒN: kế hoạch Show #5 trên Canva (danh hiệu, tiết mục) · Tài chính Toàn diện 25/12/2024 (Lucy Trà My học Học viện Âm nhạc Quốc gia).
+    photos: [
+      ndPhoto('artists/lucy-nhat-anh-1.webp', 1280, 812, 'Lucy Trà My cùng Đỗ Nhật Anh biểu diễn “Việt Nam những chuyến đi”.', ND_TANDA_5),
+      ndPhoto('artists/lucy-nhat-anh-2.webp', 1280, 853, 'Lucy Trà My và Đỗ Nhật Anh giao lưu cùng khán giả.', ND_TANDA_5),
+    ],
+    press: [P.ndSo5Dien, P.ndSo5Video, P.hnmSo5, P.ndSo5],
+    // NGUỒN: kế hoạch Show #5 trên Canva (danh hiệu, tiết mục) · Tài chính Toàn diện 25/12/2024 (Lucy Trà My học Học viện Âm nhạc Quốc gia) ·
+    //         Báo Nhân Dân 21–22/11/2026 (họ tên Đỗ Nhật Anh, lớp 8 THCS Tây Hồ, học violin; Lucy giao lưu bằng tiếng Anh) · Hà Nội mới 21/11/2026 (2 ca khúc).
     // Nghệ sĩ nhí → chỉ gắn kênh YouTube chính thức của Lucy Trà My; Nhật Anh chưa có kênh chính thức nên không gắn link.
   },
 
@@ -430,7 +464,7 @@ export const PROFILES = {
 
   'the-magma': {
     intro:
-      'Ban nhạc pop rock trẻ với tinh thần “MAGMA – Nham thạch cảm xúc”, trình diễn các ca khúc do chính nhóm sáng tác. EP đầu tay “Khong Mot...” phát hành năm 2026. Tại Tán Đa #02, MAGMA là nhóm mở màn phần Live Session — lần đầu nhóm hát sáng tác của mình trên một sân khấu lớn vào dịp đặc biệt của Thủ đô.',
+      'Ban nhạc pop rock trẻ với tinh thần “MAGMA – Nham thạch cảm xúc”, trình diễn các ca khúc do chính nhóm sáng tác. EP đầu tay “Khong Mot...” phát hành năm 2026. Tại Tán Đa #02, MAGMA là nhóm mở màn phần Live Session — lần đầu nhóm hát sáng tác của mình trên một sân khấu lớn vào dịp đặc biệt của Thủ đô. Ngày 21.11 nhóm trở lại Tán Đa #05 và có màn song ca cùng Mủn Gỗ — ban nhạc cũng do trưởng nhóm Nguyễn Nam Giang sáng lập.',
     members: [
       { name: 'Nguyễn Nam Giang', role: 'Trưởng nhóm · Bass · Sáng tác' },
       { name: 'Thanh Hiền (Bí Đỏ)', role: 'Giọng ca chính' },
@@ -450,15 +484,21 @@ export const PROFILES = {
       { title: 'Be Mine', url: '', live: true },
       { title: 'Hơi men đầu môi', url: yt('UX1nYTcGAsk'), note: 'Lyric Video · EP “Khong Mot...”', live: true },
       { title: 'Trái tim tự do', url: 'https://open.spotify.com/track/2IQRrJZzoJL4OyG9CxdErA', note: 'Spotify · từ phim “Đội bóng nữ làng Xuân”', live: true },
+      { title: 'Cố chấp', url: yt('QPgkd3Ew7fk'), note: 'Lyric Video · EP “Khong Mot...”', live: true },
+      { title: 'Can I Say Love You Today', url: '', live: true },
       { title: 'Chẳng thể níu đôi tay', url: yt('_Rydv778odE'), note: 'Lyric Video' },
     ],
     photos: [
       ndPhoto('artists/the-magma-1.webp', 1280, 854, 'Ban nhạc MAGMA trình diễn mở đầu Tán Đa 2.'),
       ndPhoto('artists/the-magma-2.webp', 1280, 854, 'Main vocal Thanh Hiền (Bí Đỏ) tại chương trình.'),
       ndPhoto('artists/the-magma-3.webp', 1280, 853, 'Các thành viên của MAGMA trình diễn tại Tán Đa 2.'),
+      ndPhoto('artists/the-magma-4.webp', 1280, 857, 'The Magma trở lại với Tán Đa show số 5 (21.11).', ND_TANDA_5),
+      ndPhoto('artists/the-magma-5.webp', 1280, 788, 'The Magma mang đến nguồn năng lượng trẻ trung, hiện đại tại Tán Đa số 5.', ND_TANDA_5),
+      ndPhoto('artists/magma-mun-go-1.webp', 1280, 795, 'Màn phối hợp giữa The Magma và Mủn Gỗ tại Tán Đa số 5.', ND_TANDA_5),
     ],
-    press: [P.ndSo5, P.nd2000, P.ndHenNhau, P.tienPhong],
-    // NGUỒN: thành viên theo phần mô tả video "Cố Chấp" trên kênh YouTube chính thức The MAGMA · EP/năm theo Spotify · Báo Nhân Dân, Tiền Phong 10–13/10/2026.
+    press: [P.ndSo5Dien, P.xayDungSo5, P.hnmSo5, P.ndSo5, P.nd2000, P.ndHenNhau, P.tienPhong],
+    // NGUỒN: thành viên theo phần mô tả video "Cố Chấp" trên kênh YouTube chính thức The MAGMA · EP/năm theo Spotify · Báo Nhân Dân, Tiền Phong 10–13/10/2026 ·
+    //         đêm 21.11: Hà Nội mới (5 bài), Báo Nhân Dân + Xây dựng (song ca cùng Mủn Gỗ). "Can I Say Love You Today" chưa có bản chính thức trên kênh → không gắn link.
   },
 
   'tuan-cry': {

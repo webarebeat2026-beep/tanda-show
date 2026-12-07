@@ -117,7 +117,8 @@ export const ARTISTS = [
     videoUrl: '',
     preview: '',
   },
-  /* ── Show #5 · 21.11.2026 · Ngày Văn hóa Việt Nam (nguồn: Canva kế hoạch Show #5, trang 4–5; ảnh crop từ poster nghệ sĩ) ── */
+  /* ── Show #5 · 21.11.2026 · Ngày Văn hóa Việt Nam (nguồn: Canva kế hoạch Show #5, trang 4–5; ảnh crop từ poster nghệ sĩ).
+       07/12: đối chiếu báo chí sau đêm diễn — Báo Nhân Dân post1004523 + post1004558 + post1004598, Hà Nội mới, Công Lý, Xây dựng, VietnamNet. ── */
   {
     id: 'hoang-thuy-linh',
     showId: 'van-hoa',
@@ -140,7 +141,7 @@ export const ARTISTS = [
     name: 'The Magma',
     role: 'Nghệ sĩ trình diễn',
     blurb: 'Ban nhạc pop rock trẻ chơi sáng tác của chính mình, giọng ca chính Thanh Hiền (Bí Đỏ) — trở lại Tán Đa sau đêm 10.10.',
-    setlist: ['Manifest (Trộm vía)', 'Hơi men đầu môi', 'Can I Say Love You Today', 'Cố chấp', 'Trái tim tự do'],
+    setlist: ['Manifest', 'Hơi men đầu môi', 'Can I Say Love You Today', 'Cố chấp', 'Trái tim tự do', 'Song ca cùng Mủn Gỗ'],
     image: theMagma5,
     w: 800, h: 445,
     pos: 'center 25%',
@@ -154,8 +155,8 @@ export const ARTISTS = [
     showId: 'van-hoa',
     name: 'Mủn Gỗ',
     role: 'Nghệ sĩ trình diễn',
-    blurb: 'Ban nhạc rock trẻ Hà Nội khai thác chất liệu văn hóa, âm hưởng dân gian các vùng miền; album “Yêu và Đi” (2023), “Cùng Em” (2026).',
-    setlist: ['Ông Hoàng Bảy', 'Lời nguyền Quan họ', 'Thênh thênh đại ngàn', 'Hoa trắng Sơn', 'Ô Quy Hồ', 'Anh có về cùng em (collab với The Magma)'],
+    blurb: 'Ban nhạc rock Hà Nội thành lập cuối năm 2021, kể chuyện truyền thuyết, tín ngưỡng, quan họ và văn hóa vùng miền trên nền rock kết hợp nhạc cụ dân tộc; giọng ca chính Quách Huy Hải.',
+    setlist: ['Ông Hoàng Bảy', 'Lời nguyền Quan họ', 'Thênh thênh đại ngàn', 'Hoa trắng Sơn La', 'Ô Quy Hồ', 'Anh có về cùng em'],
     image: munGo,
     w: 800, h: 445,
     pos: 'center 25%',
@@ -167,14 +168,14 @@ export const ARTISTS = [
   {
     id: 'lucy-tra-my-nhat-anh',
     showId: 'van-hoa',
-    name: 'Lucy Trà My & Nhật Anh',
+    name: 'Lucy Trà My & Đỗ Nhật Anh',
     role: 'Nghệ sĩ trình diễn',
-    blurb: 'Lucy Trà My: Đại biểu Quốc hội Trẻ em, Cháu ngoan Bác Hồ cấp Trung ương 2025. Nhật Anh: Cháu ngoan Bác Hồ cấp quận giai đoạn 2020–2025.',
+    blurb: 'Lucy Trà My: Đại biểu Quốc hội Trẻ em, Cháu ngoan Bác Hồ cấp Trung ương 2025. Đỗ Nhật Anh: học sinh lớp 8 THCS Tây Hồ, học violin tại Học viện Âm nhạc Quốc gia Việt Nam — lần đầu diễn tại Tán Đa.',
     setlist: ['Việt Nam những chuyến đi', 'Tựa như cơn gió'],
     image: lucyTraMyNhatAnh,
     w: 730, h: 408,
     pos: 'center 20%',
-    alt: 'Lucy Trà My mặc áo dài trắng đứng cạnh Nhật Anh mặc áo dài hồng đính hoa',
+    alt: 'Lucy Trà My mặc áo dài trắng đứng cạnh Đỗ Nhật Anh mặc áo dài hồng đính hoa',
     tone: 'amber',
     videoUrl: '',
     preview: '',
@@ -486,8 +487,8 @@ export const SHOWS = [
     dayLabel: '21.11',
     ...VENUE,
     parts: [
-      { title: 'Phần 1 · Ngày Văn hóa Việt Nam', text: 'Lucy Trà My và Nhật Anh thể hiện “Việt Nam những chuyến đi” và “Tựa như cơn gió”.' },
-      { title: 'Phần 2 · Thanh âm', text: 'Hoàng Thùy Linh, The Magma và Mủn Gỗ trình diễn những ca khúc của mình.' },
+      { title: 'Phần 1 · Ngày Văn hóa Việt Nam', text: 'Màn flashmob khuấy động phố đi bộ Hồ Gươm, rồi Lucy Trà My và Đỗ Nhật Anh thể hiện “Việt Nam những chuyến đi” và “Tựa như cơn gió”.' },
+      { title: 'Phần 2 · Thanh âm', text: 'The Magma và Mủn Gỗ trình diễn sáng tác của mình, cùng một màn song ca giữa hai ban nhạc; Hoàng Thùy Linh khép lại đêm nhạc với “See tình” và mashup “Để Mị nói cho mà nghe” – “Bo xì bo”.' },
     ],
   },
   {
