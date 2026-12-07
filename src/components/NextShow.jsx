@@ -85,7 +85,7 @@ function Ticket({ show, past }) {
             </span>
           </div>
           <div className={`relative flex-1 p-6 sm:p-9 ${past ? 'pb-20 sm:pb-20' : ''}`}>
-            <p className="font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-brick">Cuộc hẹn sắp tới</p>
+            <p className="font-mono text-[11px] font-bold uppercase tracking-[0.25em] text-brick">{past ? 'Cuộc hẹn vừa qua' : 'Cuộc hẹn sắp tới'}</p>
             <h3 className="mt-3 font-serif text-4xl font-black italic leading-none sm:text-5xl lg:text-6xl">{show.title}</h3>
             <p className="mt-3 font-serif text-lg italic text-ink/75">{show.theme}</p>
 
@@ -272,12 +272,15 @@ export default function NextShow() {
 
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
-          <Eyebrow className="justify-center">Đêm diễn tiếp theo</Eyebrow>
+          {/* đêm gần nhất đã diễn và chưa có lịch mới → đổi lời cho đúng thực tế */}
+          <Eyebrow className="justify-center">{past ? 'Đêm diễn gần nhất' : 'Đêm diễn tiếp theo'}</Eyebrow>
           <h2 id="show-title" className="mt-5 font-serif text-4xl font-bold leading-tight text-cream sm:text-5xl">
-            Cuộc hẹn <span className="italic text-amber">sắp tới</span>
+            Cuộc hẹn <span className="italic text-amber">{past ? 'vừa qua' : 'sắp tới'}</span>
           </h2>
           <p className="mt-5 text-[17px] leading-relaxed text-muted">
-            Một tối ra phố. Một cuộc hẹn với âm nhạc. Xem lịch Tán Đa tiếp theo và rủ một người bạn cùng đến.
+            {past
+              ? 'Cảm ơn bạn đã đến dưới tán đa. Lịch đêm diễn tiếp theo đang được cập nhật — để lại thông tin, Tán Đa báo bạn khi cuộc hẹn mới được mở.'
+              : 'Một tối ra phố. Một cuộc hẹn với âm nhạc. Xem lịch Tán Đa tiếp theo và rủ một người bạn cùng đến.'}
           </p>
         </Reveal>
 

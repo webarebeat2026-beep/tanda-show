@@ -14,11 +14,17 @@
 const ND_TANDA_1 = 'https://nhandan.vn/nhung-sac-mau-am-nhac-duoi-tan-da-post989669.html'
 const ND_TANDA_2 = 'https://nhandan.vn/anh-tan-da-so-thu-2-hen-nhau-giua-thu-do-thang-muoi-post994393.html'
 const ND_TANDA_3 = 'https://nhandan.vn/anh-vinh-khuat-cung-nghich-va-sloth-chay-het-minh-tai-tan-da-show-post997855.html'
+const ND_TANDA_6 = 'https://nhandan.vn/anh-tan-da-show-so-6-tiep-lua-tu-hao-qua-nhung-giai-dieu-viet-post1007881.html'
 
 const yt = (id) => `https://www.youtube.com/watch?v=${id}`
 
 /* Bài báo về Tán Đa có nhắc tới nghệ sĩ (dùng chung giữa các hồ sơ) */
 const P = {
+  ndSo6: { outlet: 'Báo Nhân Dân', title: '“Tán Đa Show” số 6: Tiếp lửa tự hào qua những giai điệu Việt', date: '2026-12-06', url: ND_TANDA_6 },
+  ndSo6Video: { outlet: 'Báo Nhân Dân', title: 'Một đêm nhạc dưới tán đa, cách người trẻ nói lời tự hào dân tộc', date: '2026-12-06', url: 'https://nhandan.vn/video-mot-dem-nhac-duoi-tan-da-cach-nguoi-tre-noi-loi-tu-hao-dan-toc-post1007929.html' },
+  ndGuongMat6: { outlet: 'Báo Nhân Dân', title: 'Những gương mặt tham gia Tán Đa Show số 6', date: '2026-12-04', url: 'https://nhandan.vn/nhung-guong-mat-tham-gia-tan-da-show-so-6-post1007424.html' },
+  hnmSo6: { outlet: 'Báo Hà Nội mới', title: '“Tán Đa Show” số 6: “Tiếp lửa tự hào” qua những giai điệu', date: '2026-12-06', url: 'https://hanoimoi.vn/tan-da-show-so-6-tiep-lua-tu-hao-qua-nhung-giai-dieu-1769187.html' },
+  xayDungSo6: { outlet: 'Báo Xây dựng', title: 'Hà Myo mang xẩm, rap khuấy động đêm nhạc dưới tán đa bên Hồ Gươm', date: '2026-12-06', url: 'https://baoxaydung.vn/ha-myo-mang-xam-rap-khuay-dong-dem-nhac-duoi-tan-da-ben-ho-guom-192261206110000232.htm' },
   ndSo5: { outlet: 'Báo Nhân Dân', title: 'Ca sĩ Hoàng Thùy Linh sẽ xuất hiện trong “Tán Đa show” số 5', date: '2026-11-17', url: 'https://nhandan.vn/ca-si-hoang-thuy-linh-se-xuat-hien-trong-tan-da-show-so-5-post1003378.html' },
   ndSacMau: { outlet: 'Báo Nhân Dân', title: 'Những sắc màu âm nhạc dưới tán đa', date: '2026-09-19', url: ND_TANDA_1 },
   ndHenNhau: { outlet: 'Báo Nhân Dân', title: 'Tán Đa số thứ 2 - Hẹn nhau giữa Thủ đô tháng Mười', date: '2026-10-11', url: ND_TANDA_2 },
@@ -186,6 +192,103 @@ export const PROFILES = {
     ],
     // NGUỒN: hồ sơ Show #4 (danh hiệu, tiết mục) · Tài chính Toàn diện 25/12/2024 (Lucy Trà My) · Kinh tế & Đô thị 26/01/2026, Dân trí 08/01/2025 (Hoàng Trung Hải).
     // Nghệ sĩ nhí → chỉ gắn kênh YouTube chính thức của Lucy Trà My; Hoàng Trung Hải chưa có kênh chính thức nên không gắn link.
+  },
+
+  /* ── Show #6 · 05.12.2026 ── */
+  'ha-myo': {
+    intro:
+      'Ca sĩ Nhà hát Ca Múa Nhạc Việt Nam, theo đuổi dòng nhạc dân gian đương đại: kết hợp hát xẩm, hát xoan với rap, âm nhạc điện tử và vũ đạo. “Xẩm Hà Nội” giúp cô giành giải Bài hát hay nhất về Hà Nội tại Giọng hát hay Hà Nội 2020; năm 2022 cô là Quán quân Sàn chiến giọng hát và Gương mặt trẻ Việt Nam tiêu biểu. Tại Tán Đa #06, lần đầu tiên khán giả được mời lên sân khấu cùng hát với nghệ sĩ.',
+    facts: [
+      { label: 'Giải thưởng', value: 'Gương mặt trẻ Việt Nam tiêu biểu 2022 · Quán quân Sàn chiến giọng hát 2022 · Bài hát hay nhất về Hà Nội 2020 (“Xẩm Hà Nội”) · 2 Bằng khen của Bộ trưởng Bộ VHTTDL 2021' },
+    ],
+    links: [
+      { type: 'facebook', url: 'https://www.facebook.com/ngochavhntqd' },
+      { type: 'youtube', url: 'https://www.youtube.com/@H%C3%A0MyoOfficial-q8p' },
+    ],
+    songs: [
+      { title: 'Xẩm Hà Nội', url: yt('PEVzwms9Aao'), note: 'Official Music Video · Xẩm + Rap + EDM', live: true },
+      { title: 'Giai điệu Việt Nam mình', url: yt('g70RIxyILus'), note: 'Theme song FPT “Tích Tịch Tình Tang”', live: true },
+      { title: 'Nghiêng nước nghiêng thành', url: yt('Wb9Yldsa7a4'), note: 'Live · Hồn Việt VTV3, 14/11/2026', live: true },
+      { title: 'Nụ cười 18 20', url: '', live: true },
+    ],
+    photos: [
+      ndPhoto('artists/ha-myo-1.webp', 1280, 960, 'Hà Myo khuấy động Tán Đa Show bằng bản hit “Xẩm Hà Nội”.', ND_TANDA_6),
+      ndPhoto('artists/ha-myo-2.webp', 1280, 854, 'Khán giả hòa nhịp cùng Hà Myo theo từng giai điệu.', ND_TANDA_6),
+    ],
+    press: [
+      P.ndSo6,
+      { outlet: 'Báo Nhân Dân', title: 'Ca sĩ Hà Myo mang “Xẩm Hà Nội” và “Giai điệu Việt Nam mình” đến Tán Đa show', date: '2026-12-06', url: 'https://nhandan.vn/ca-si-ha-myo-mang-xam-ha-noi-va-giai-dieu-viet-nam-minh-den-tan-da-show-post1007859.html' },
+      { outlet: 'VTV', title: 'Hà Myo đưa “Xẩm Hà Nội” đến Tán đa show', date: '2026-12-06', url: 'https://vtv.vn/ha-myo-dua-xam-ha-noi-den-tan-da-show-100261206075521578.htm' },
+      P.xayDungSo6,
+      P.ndSo6Video,
+      { outlet: 'Báo Nhân Dân', title: 'Ca sĩ Hà Myo sẽ góp mặt tại Tán Đa Show số 6', date: '2026-12-01', url: 'https://nhandan.vn/ca-si-ha-myo-se-gop-mat-tai-tan-da-show-so-6-post1006745.html' },
+    ],
+    // NGUỒN: mục giới thiệu kênh YouTube chính thức "Hà Myo Official" (đơn vị công tác, giải thưởng, link Facebook) · Báo Nhân Dân 01/12, 04/12, 06/12/2026 (tiết mục thực tế, mời khán giả lên sân khấu).
+    // "Nụ cười 18 20" chưa có bản chính thức trên kênh Hà Myo → không gắn link.
+  },
+
+  'heather-band': {
+    intro:
+      'Heather là ca sĩ, đồng thời là nhạc sĩ sáng tác ở Hà Nội, từng có gần 7 năm sống tại Nhật Bản. Cô hát tiếng Anh cùng Raven x Rabbit, thể hiện sáng tác tiếng Nhật cùng ban nhạc Nhật–Việt FURO, và từng là giọng ca chính của ban nhạc rock Nhật–Việt KURROCK (“Lạnh”, “Si”). Về Việt Nam, cô ra mắt album đầu tay cùng Raven x Rabbit (12/2024) và phát triển các sáng tác tiếng Việt dưới nghệ danh Heather.',
+    facts: [
+      { label: 'Sản phẩm', value: 'Single “Màu xám tiêu điều”, “LUST4U” (2025) · “Có ai yêu được em đâu”, “Không đầu không cuối”' },
+    ],
+    links: [
+      { type: 'facebook', url: 'https://www.facebook.com/adieuhang' },
+      { type: 'instagram', url: 'https://www.instagram.com/adieuhang' },
+      { type: 'tiktok', url: 'https://www.tiktok.com/@adieuhang' },
+      { type: 'youtube', url: 'https://www.youtube.com/@adieuhang' },
+    ],
+    songs: [
+      { title: 'Cơn mưa vội vã', url: '', live: true },
+      { title: 'Gọi trăng', url: '', live: true },
+      { title: 'Không đầu không cuối', url: yt('dtee7w0RM90'), note: 'Lyric Video', live: true },
+      { title: 'Có ai yêu được em đâu', url: yt('_9LTrDY0gzo'), note: 'Lyric Video', live: true },
+      { title: 'Sau khi em đi', url: '', live: true },
+      { title: 'Màu xám tiêu điều (ft. datfitzx)', url: yt('zHfw0LCS3N4'), note: 'Official Lyric Video · 2025' },
+      { title: 'LUST4U (ft. datfitzx)', url: yt('5qj0BE1a3_Y'), note: 'Official Lyric Video · 2025' },
+    ],
+    photos: [
+      ndPhoto('artists/heather-band-1.webp', 1280, 854, 'Heather & Band mang đến những sắc thái âm nhạc giàu cảm xúc về tình yêu và rung động trong cuộc sống.', ND_TANDA_6),
+      ndPhoto('artists/heather-band-2.webp', 1280, 854, 'Heather & Band với “Cơn mưa vội vã”, “Gọi trăng”, “Không đầu không cuối”...', ND_TANDA_6),
+      ndPhoto('artists/heather-band-3.webp', 1280, 854, 'Giọng ca chính Heather đầy da diết qua từng tác phẩm.', ND_TANDA_6),
+    ],
+    press: [P.ndSo6, P.ndSo6Video, P.ndGuongMat6, P.xayDungSo6],
+    // NGUỒN: Báo Nhân Dân 04/12/2026 "Những gương mặt tham gia Tán Đa Show số 6" (tiểu sử) · Báo Nhân Dân 06/12/2026 (tiết mục thực tế) ·
+    //         link MXH từ mục giới thiệu kênh YouTube chính thức @adieuhang; bài hát kiểm bằng oEmbed. Chưa có nguồn ghi tên thành viên band → không có mục Thành viên.
+  },
+
+  'khau-band': {
+    intro:
+      'Ban nhạc rock có trụ sở tại Hà Nội, thành lập năm 2016 từ nhóm bạn bè, sinh viên khu vực Đại học Xây dựng Hà Nội. Kháu theo đuổi tinh thần rock trẻ trung, phóng khoáng, thử nghiệm nhiều sắc thái như alternative folk rock; từng mở màn liveshow “Trở về” của Bức Tường (2021) và góp mặt ở Hà Nội chốn đi về, VNLE Concert, Viet Rock Show.',
+    links: [{ type: 'youtube', url: 'https://www.youtube.com/@khauofficial3012' }],
+    songs: [
+      { title: 'Cứ đi cứ yêu', url: '', live: true },
+      { title: 'False Heaven (ft. Hoàng Huy)', url: yt('AoJBDJSzWx8'), note: 'KHÁU OFFICIAL', live: true },
+      { title: 'Hỏa', url: yt('QCCtpZ8norQ'), note: 'Official Lyric Video', live: true },
+      { title: 'Rơi', url: '', live: true },
+      { title: 'Trôi', url: '', live: true },
+    ],
+    photos: [
+      ndPhoto('artists/khau-band-1.webp', 1280, 853, 'Kháu Band mang tới tinh thần rock phóng khoáng với những sáng tác mang đậm dấu ấn cá nhân.', ND_TANDA_6),
+      ndPhoto('artists/khau-band-2.webp', 1280, 854, 'Kháu Band thể hiện các ca khúc rock đầy năng lượng: “Cứ đi cứ yêu”, “Hỏa”, “Trôi”...', ND_TANDA_6),
+      ndPhoto('artists/khau-band-3.webp', 1280, 854, 'Kháu Band trình diễn đầy năng lượng tại Tán Đa Show số 6.', ND_TANDA_6),
+    ],
+    press: [P.ndSo6, P.ndSo6Video, P.ndGuongMat6, P.xayDungSo6],
+    // NGUỒN: Báo Nhân Dân 04/12/2026 "Những gương mặt tham gia Tán Đa Show số 6" (tiểu sử) · Báo Nhân Dân 06/12/2026 (setlist thực tế) ·
+    //         kênh YouTube "KHÁU OFFICIAL" (mô tả "A Rock band from Hanoi"), video kiểm bằng oEmbed. Chưa có nguồn đủ tên thành viên → không có mục Thành viên.
+  },
+
+  'tea-band': {
+    intro:
+      'Nhóm nhạc trẻ mở màn Tán Đa #06 – “Tiếp lửa tự hào” với “Tinh hoa Việt Nam”, khơi dậy niềm tự hào về bản sắc văn hóa và vẻ đẹp đất nước, con người Việt Nam. Trên sân khấu có ca sĩ Ngọc Ánh và nghệ sĩ guitar Nguyễn Văn Thọ.',
+    songs: [{ title: 'Tinh hoa Việt Nam', url: '', live: true }],
+    photos: [
+      ndPhoto('artists/tea-band-1.webp', 1280, 853, 'Tea Band tôn vinh bản sắc văn hóa và vẻ đẹp đất nước, con người Việt Nam qua “Tinh hoa Việt Nam”.', ND_TANDA_6),
+    ],
+    press: [P.ndSo6, P.ndSo6Video, P.hnmSo6],
+    // NGUỒN: Báo Nhân Dân 06/12/2026 (post1007881 ảnh, post1007929 video: tên ca sĩ Ngọc Ánh, guitar Nguyễn Văn Thọ) · Hà Nội mới 06/12/2026.
+    // Chưa tìm được kênh chính thức của Tea Band → không gắn link.
   },
 
   'hoang-thuy-linh': {

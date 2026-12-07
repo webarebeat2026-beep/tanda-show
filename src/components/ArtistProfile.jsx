@@ -78,7 +78,7 @@ function AboutTab({ p, artist }) {
           <img src={artist.image} alt="" aria-hidden="true" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-40 blur-2xl" />
           <img src={artist.image} alt={`Ảnh nghệ sĩ ${artist.name}`} className="relative mx-auto max-h-[420px] w-auto max-w-full object-contain" />
         </div>
-        <figcaption className="mt-2 text-sm text-muted">{artist.name} · ảnh từ hồ sơ chương trình Tán Đa</figcaption>
+        <figcaption className="mt-2 text-sm text-muted">{artist.name} · {artist.imageCredit || 'ảnh từ hồ sơ chương trình Tán Đa'}</figcaption>
       </figure>
       {p.intro &&<p className="text-[16px] leading-relaxed text-cream/90">{p.intro}</p>}
       {p.facts?.map((f) => (

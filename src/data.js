@@ -23,7 +23,8 @@ import munGo from './assets/artists/mun-go.webp'
 import lucyTraMyNhatAnh from './assets/artists/lucy-tra-my-nhat-anh.webp'
 import haMyo from './assets/artists/ha-myo.webp'
 import heatherBand from './assets/artists/heather-band.webp'
-import f5Band from './assets/artists/f5-band.webp'
+import khauBand from './assets/artists/khau-band.webp'
+import teaBand from './assets/artists/tea-band.webp'
 import logoBND from './assets/logo/bao-nhan-dan.webp'
 import logoBeat from './assets/logo/beat-network.webp'
 import logoNVH from './assets/logo/nha-van-hoa.webp'
@@ -39,7 +40,8 @@ export const NAV = [
 
 /* Section 3 — Nghệ sĩ từng đêm diễn (nguồn: hồ sơ chương trình chính thức "SHOW tháng 9.pdf", "Chính.pdf",
    "BEAT Network - Kế hoạch Tán Đa Show #4.pdf",
-   Canva "BEAT Network - Kế hoạch Tán Đa Show #5" — canva.com/design/DAHagoJ29Qw).
+   Canva "BEAT Network - Kế hoạch Tán Đa Show #5" — canva.com/design/DAHagoJ29Qw;
+   Show #6: báo chí đưa tin sau đêm diễn — Báo Nhân Dân 06/12/2026 post1007881 + post1007929, Hà Nội mới, Người Hà Nội).
    showId: khớp với SHOWS bên dưới — thẻ được nhóm theo đêm diễn, thẻ đầu mỗi nhóm là thẻ dọc lớn.
    Trên trang: đêm sắp tới (hoặc mới nhất) hiện đầy đủ, các đêm trước thu gọn — rê chuột / bấm để mở.
    tone: màu duotone khi hover (amber | brick | moss).
@@ -47,22 +49,24 @@ export const NAV = [
             (Báo Nhân Dân 19.09 & 10–11.10), có thể khác danh sách dự kiến trong hồ sơ chương trình.
    Hồ sơ chi tiết (bio, thành viên, mạng xã hội, bài hát, ảnh, báo chí) nằm ở src/artistProfiles.js.
    tentative: true → hiện nhãn "Dự kiến" (thẻ nghệ sĩ). Ở SHOWS, tentative: true = cả đêm mới là dự kiến.
+   imageCredit: ghi nguồn ảnh thẻ trong hồ sơ (bỏ trống = "ảnh từ hồ sơ chương trình Tán Đa").
    videoUrl / preview: để '' thì ẩn nút xem lại / nghe thử. */
 export const ARTISTS = [
-  /* ── Show #6 · 05.12.2026 · DỰ KIẾN (nguồn: Canva kế hoạch Show #5, trang 8–10; chưa có giờ, tiểu sử, tiết mục) ── */
+  /* ── Show #6 · 05.12.2026 · “Tiếp lửa tự hào” (line-up + tiết mục THỰC TẾ theo Báo Nhân Dân 06/12/2026 post1007881, post1007929;
+       ảnh Hà Myo/Heather từ kế hoạch Show #5; ảnh Kháu/Tea Band cắt từ bài ảnh Báo Nhân Dân post1007881).
+       F5 Band có trong kế hoạch dự kiến nhưng KHÔNG diễn → đã bỏ. ── */
   {
     id: 'ha-myo',
     showId: 'khang-chien',
     name: 'Hà Myo',
     role: 'Headliner',
-    blurb: '',
-    setlist: [],
+    blurb: 'Gương mặt trẻ Việt Nam tiêu biểu 2022, làm mới âm nhạc dân gian bằng hát xẩm, hát xoan kết hợp rap và nhạc điện tử — lần đầu tiên mời khán giả lên sân khấu Tán Đa cùng hát.',
+    setlist: ['Xẩm Hà Nội', 'Giai điệu Việt Nam mình', 'Nghiêng nước nghiêng thành', 'Nụ cười 18 20'],
     image: haMyo,
     w: 300, h: 300,
     pos: 'center 25%',
     alt: 'Ca sĩ Hà Myo búi tóc cao, mặc áo voan xanh lá, đeo hoa tai ngọc xanh',
     tone: 'moss',
-    tentative: true,
     videoUrl: '',
     preview: '',
   },
@@ -71,30 +75,45 @@ export const ARTISTS = [
     showId: 'khang-chien',
     name: 'Heather & Band',
     role: 'Indie band',
-    blurb: '',
-    setlist: [],
+    blurb: 'Heather — ca sĩ, nhạc sĩ Hà Nội từng gần 7 năm sống tại Nhật Bản, hát cả tiếng Việt, tiếng Anh, tiếng Nhật — mang đến những sáng tác nhẹ nhàng về tình yêu và rung động.',
+    setlist: ['Cơn mưa vội vã', 'Gọi trăng', 'Không đầu không cuối', 'Có ai yêu được em đâu', 'Sau khi em đi'],
     image: heatherBand,
     w: 799, h: 533,
     pos: 'center 45%',
     alt: 'Heather & Band biểu diễn trên sân khấu dưới ánh đèn',
     tone: 'amber',
-    tentative: true,
     videoUrl: '',
     preview: '',
   },
   {
-    id: 'f5-band',
+    id: 'khau-band',
     showId: 'khang-chien',
-    name: 'F5 Band',
-    role: 'Indie band',
-    blurb: '',
-    setlist: [],
-    image: f5Band,
-    w: 800, h: 598,
-    pos: 'center 45%',
-    alt: 'F5 Band biểu diễn trên sân khấu ánh đèn cam',
+    name: 'Kháu Band',
+    role: 'Ban nhạc rock',
+    blurb: 'Ban nhạc rock Hà Nội thành lập năm 2016 từ nhóm bạn sinh viên Đại học Xây dựng, theo đuổi tinh thần rock trẻ trung, phóng khoáng.',
+    setlist: ['Cứ đi cứ yêu', 'False Heaven', 'Hỏa', 'Rơi', 'Trôi'],
+    image: khauBand,
+    w: 800, h: 533,
+    pos: 'center 70%',
+    imageCredit: 'ảnh: Báo Nhân Dân, Tán Đa Show số 6',
+    alt: 'Năm thành viên Kháu Band chơi guitar, bass và hát trên sân khấu Tán Đa Show số 6',
     tone: 'brick',
-    tentative: true,
+    videoUrl: '',
+    preview: '',
+  },
+  {
+    id: 'tea-band',
+    showId: 'khang-chien',
+    name: 'Tea Band',
+    role: 'Nhóm nhạc trẻ',
+    blurb: 'Nhóm nhạc trẻ mang đến “Tinh hoa Việt Nam”, tôn vinh bản sắc văn hóa và vẻ đẹp đất nước, con người Việt Nam.',
+    setlist: ['Tinh hoa Việt Nam'],
+    image: teaBand,
+    w: 800, h: 533,
+    pos: 'center 65%',
+    imageCredit: 'ảnh: Báo Nhân Dân, Tán Đa Show số 6',
+    alt: 'Ca sĩ Tea Band mặc áo dài trắng hát cùng ban nhạc trên sân khấu Tán Đa Show số 6',
+    tone: 'amber',
     videoUrl: '',
     preview: '',
   },
@@ -472,21 +491,21 @@ export const SHOWS = [
     ],
   },
   {
-    // nguồn: Canva "BEAT Network - Kế hoạch Tán Đa Show #5", trang 8–10 — "DỰ KIẾN TỔ CHỨC 5.12.2026", chưa công bố giờ
+    // nguồn: báo chí sau đêm diễn — Báo Nhân Dân 06/12/2026 (post1007881, post1007929, post1007859), Hà Nội mới, Công Luận (giờ 19h)
     id: 'khang-chien',
-    tentative: true,
     title: 'Tán Đa Show',
-    theme: 'Số 06 · Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (dự kiến)',
-    shortTheme: 'Kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (dự kiến)',
-    start: '2026-12-05T00:00:00+07:00',
+    theme: 'Số 06 · Chủ đề “Tiếp lửa tự hào” · Hướng tới 80 năm Ngày Toàn quốc kháng chiến',
+    shortTheme: 'Chủ đề “Tiếp lửa tự hào”',
+    start: '2026-12-05T19:00:00+07:00',
     durationHours: 1.5,
     durationLabel: 'Khoảng 75–90 phút',
-    timeLabel: null,
+    timeLabel: '19H',
     dateLabel: '05.12.2026',
     dayLabel: '05.12',
     ...VENUE,
     parts: [
-      { title: 'Phần 2 · Thanh âm (dự kiến)', text: 'Headliner Hà Myo cùng các ban nhạc indie Heather & Band, F5 Band.' },
+      { title: 'Mở màn · Tiếp lửa tự hào', text: 'Tiết mục múa “Viết tiếp câu chuyện hòa bình” của Câu lạc bộ nghệ thuật POD và Câu lạc bộ võ thuật EAUT, gợi nhắc sự hy sinh của các thế hệ đi trước; Tea Band trình diễn “Tinh hoa Việt Nam”.' },
+      { title: 'Thanh âm', text: 'Kháu Band, Heather & Band và ca sĩ Hà Myo trình diễn những ca khúc của mình. Lần đầu tiên tại Tán Đa, khán giả được mời lên sân khấu cùng hát với nghệ sĩ.' },
     ],
   },
 ]
